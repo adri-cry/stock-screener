@@ -1,0 +1,32 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { version = "0.7", features = ["json", "multipart"] }
+tokio-tungstenite = { workspace = true }
+futures-util = { workspace = true }
+tokio = { workspace = true }
+tower = { version = "0.5", features = ["full"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+jsonwebtoken = "9"
+bcrypt = "0.15"
+reqwest = { workspace = true }
+db = { path = "../db" }
+agent = { path = "../agent" }
+screener-filter = { path = "../screener-filter" }
+screener-scraper = { path = "../scraper" }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+sqlx = { workspace = true }
+rust_decimal = { workspace = true }
+anyhow = { workspace = true }
+dotenvy = { workspace = true }
+sha2 = "0.10"
+tokio-tungstenite = "0.21"
+futures-util = "0.3"
